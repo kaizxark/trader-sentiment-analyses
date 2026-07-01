@@ -16,7 +16,7 @@ This project explores the relationship between Bitcoin market sentiment and trad
 
 ## Files
 - `fear_greed_index.csv` — daily sentiment data
-- `historical_data.csv` — historical trade data
+- `historical_data.csv` — historical trade data (coundn't add because the file was large)
 
 ## Requirements
 
